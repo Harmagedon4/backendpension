@@ -1,0 +1,36 @@
+[
+    {
+        "batchId": "20251205_001",
+        "date": "2025-12-05T10:57:02.245197",
+        "participants": [
+            {
+                "periode": "2023-T1",
+                "first_name": "1",
+                "rendement": "8.2",
+                "msisdn": "12500",
+                "amount": "4200",
+                "status": "valide",
+                "receipt": null
+            },
+            {
+                "periode": "2023-T2",
+                "first_name": "1",
+                "rendement": "8.5",
+                "msisdn": "13000",
+                "amount": "4100",
+                "status": "valide",
+                "receipt": null
+            },
+            {
+                "periode": "2023-T1",
+                "first_name": "2",
+                "rendement": "15.3",
+                "msisdn": "7800",
+                "amount": "2100",
+                "status": "valide",
+                "receipt": null
+            }
+        ],
+        "summary_pdf": null
+    }
+]
